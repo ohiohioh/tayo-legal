@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>塔友 隱私權政策</title>
-  <meta name="description" content="塔友（Tayo）隱私權政策：說明我們如何蒐集、使用、保存與刪除您的個人資料。">
+  <title>Tayo 隱私權政策</title>
+  <meta name="description" content="Tayo 隱私權政策：說明 Tayo 可能蒐集哪些資料、如何使用與分享，以及你如何管理、撤回同意或要求刪除資料。">
   <style>
     :root {
       --bg: #f7f4ef;
@@ -15,7 +16,11 @@
       --accent: #6b4c8a;
       --accent-soft: #f1e9f8;
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       color: var(--ink);
@@ -23,33 +28,56 @@
       font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
       line-height: 1.75;
     }
+
     header {
       background: #2b2430;
       color: #f7f4ef;
       padding: 48px 20px 40px;
     }
-    header .wrap, main, footer { max-width: 760px; margin: 0 auto; }
+
+    header .wrap,
+    main,
+    footer {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
     .eyebrow {
       letter-spacing: 0.18em;
       font-size: 12px;
       color: #cbb8de;
       text-transform: uppercase;
     }
-    h1 { margin: 8px 0 10px; font-size: 32px; line-height: 1.25; }
-    .meta { color: #d9d0c4; font-size: 14px; }
-    main { padding: 36px 20px 64px; }
+
+    h1 {
+      margin: 8px 0 10px;
+      font-size: 32px;
+      line-height: 1.25;
+    }
+
+    .meta {
+      color: #d9d0c4;
+      font-size: 14px;
+    }
+
+    main {
+      padding: 36px 20px 64px;
+    }
+
     .card {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 16px;
       padding: 28px 24px;
     }
+
     nav {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
       margin-bottom: 28px;
     }
+
     nav a {
       color: var(--accent);
       text-decoration: none;
@@ -58,269 +86,349 @@
       padding: 6px 12px;
       font-size: 14px;
     }
+
     h2 {
       font-size: 22px;
       margin: 36px 0 10px;
       padding-top: 8px;
       border-top: 1px solid var(--line);
     }
-    h2:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
-    h3 { font-size: 17px; margin: 20px 0 8px; }
-    p, li { color: var(--ink); }
-    ul { padding-left: 1.2em; }
-    .muted { color: var(--muted); }
+
+    h2:first-of-type {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+
+    h3 {
+      font-size: 17px;
+      margin: 20px 0 8px;
+    }
+
+    p,
+    li {
+      color: var(--ink);
+    }
+
+    ul {
+      padding-left: 1.2em;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
       font-size: 14px;
       margin: 12px 0 20px;
     }
-    th, td {
+
+    th,
+    td {
       border: 1px solid var(--line);
       padding: 10px 12px;
       text-align: left;
       vertical-align: top;
     }
-    th { background: var(--accent-soft); }
-    .en { margin-top: 56px; padding-top: 12px; }
-    .en h1 { font-size: 26px; }
+
+    th {
+      background: var(--accent-soft);
+    }
+
+    .placeholder {
+      background: #fff3cd;
+      padding: 0 4px;
+      border-radius: 4px;
+    }
+
     footer {
       padding: 0 20px 48px;
       color: var(--muted);
       font-size: 13px;
     }
-    a { color: var(--accent); }
+
+    a {
+      color: var(--accent);
+    }
   </style>
 </head>
+
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow">Tayo / 塔友</div>
-      <h1>隱私權政策</h1>
-      <p class="meta">生效日期：2026 年 9 月 16 日　｜　最後更新日期：2026 年 9 月 16 日</p>
+      <div class="eyebrow">Tayo</div>
+      <h1>Tayo 隱私權政策</h1>
+      <p class="meta">最後更新日期：2026 年 11 月 27 日</p>
     </div>
   </header>
   <main>
     <nav>
-      <a href="#zh">中文</a>
-      <a href="#en">English</a>
       <a href="delete-account.html">刪除帳戶</a>
       <a href="#contact">聯絡我們</a>
     </nav>
-    <div class="card" id="zh">
-      <p>歡迎使用「塔友」（Tayo，以下稱「本 App」）。本隱私權政策說明營運者 <strong>Leadion</strong>（以下稱「我們」）如何蒐集、使用、保存、分享與刪除您的個人資料。使用本 App，即表示您了解本政策所述之處理方式。</p>
-      <p class="muted">本政策係依本 App 目前實際功能撰寫，若日後新增登入方式、廣告、分析或推播等功能，我們會同步更新本頁與商店資料安全資訊。</p>
+    <div class="card">
+      <p>Tayo 由熱點行銷股份有限公司（以下稱「本公司」、「我們」或「Tayo」）提供。</p>
+      <p>我們重視你的隱私與個人資料安全。本政策說明 Tayo 可能蒐集哪些資料、如何使用資料、可能與哪些第三方分享，以及你可以如何管理、撤回同意或要求刪除資料。</p>
 
-      <h2>1. 我們蒐集哪些資料</h2>
+      <h2>一、資料控制者</h2>
+      <ul>
+        <li>服務提供者：熱點行銷股份有限公司</li>
+        <li>公司地址：台北市大安區和平東路一段6號11樓</li>
+        <li>客服 Email：<a href="mailto:service@hotspotmkt.com">service@hotspotmkt.com</a></li>
+        <li>隱私權聯絡 Email：<a href="mailto:service@hotspotmkt.com">service@hotspotmkt.com</a></li>
+      </ul>
+
+      <h2>二、我們可能蒐集的資料</h2>
+      <p>依你使用的功能不同，我們可能蒐集或處理以下資訊：</p>
+
+      <h3>1. 帳號與登入資料</h3>
+      <p>包括：</p>
+      <ul>
+        <li>電子郵件地址</li>
+        <li>使用者帳號 ID</li>
+        <li>登入方式</li>
+        <li>第三方登入識別碼</li>
+        <li>帳號建立及登入紀錄</li>
+      </ul>
+      <p>若使用第三方登入服務，我們可能透過以下服務取得必要的帳號識別資訊：</p>
+      <p><span class="placeholder">【Login Provider：待填，例如 Sign in with Apple / Google Sign-In】</span></p>
+
+      <h3>2. 個人檔案與虛擬身份資料</h3>
+      <p>包括：</p>
+      <ul>
+        <li>暱稱</li>
+        <li>Avatar／紙娃娃造型</li>
+        <li>個人偏好設定</li>
+        <li>使用者自行設定的公開資訊</li>
+      </ul>
+      <p>Tayo 原則上不以現實世界真人頭像作為核心配對依據。</p>
+
+      <h3>3. 使用者主動建立的內容</h3>
+      <p>包括：</p>
+      <ul>
+        <li>心願</li>
+        <li>心情與反思文字</li>
+        <li>心語筆記</li>
+        <li>塔羅或牌卡相關提問</li>
+        <li>祝福內容</li>
+        <li>聊天內容</li>
+        <li>共鳴互動</li>
+        <li>其他使用者主動輸入或分享的內容</li>
+      </ul>
+
+      <h3>4. 個人化與自我探索資料</h3>
+      <p>為提供 Inner Soul、七色／脈輪光譜、內容推薦、共鳴推薦與遇見功能，我們可能分析：</p>
+      <ul>
+        <li>使用者主動輸入的心願</li>
+        <li>問題文字與語意</li>
+        <li>近期反覆關注的主題</li>
+        <li>自我探索內容</li>
+        <li>共鳴與互動紀錄</li>
+        <li>使用時間及內容歷史</li>
+        <li>與其他使用者的相容性或共鳴相關訊號</li>
+      </ul>
+      <p>這些資料可能用於建立個人化的內在反思輪廓，並影響 Tayo 顯示的內容、推薦及遇見結果。</p>
+
+      <h3>5. 使用紀錄</h3>
+      <p>可能包括：</p>
+      <ul>
+        <li>功能使用狀況</li>
+        <li>任務及徽章</li>
+        <li>共鳴紀錄</li>
+        <li>配對／遇見紀錄</li>
+        <li>App 操作事件</li>
+        <li>功能點擊紀錄</li>
+        <li>App 使用時間</li>
+      </ul>
+
+      <h3>6. 裝置與技術資料</h3>
+      <p>可能包括：</p>
+      <ul>
+        <li>裝置類型</li>
+        <li>作業系統版本</li>
+        <li>App 版本</li>
+        <li>Crash log</li>
+        <li>錯誤紀錄</li>
+        <li>IP 位址</li>
+        <li>安全性及防濫用相關紀錄</li>
+      </ul>
+
+      <h3>7. 客服及檢舉資料</h3>
+      <p>包括：</p>
+      <ul>
+        <li>使用者提交的問題</li>
+        <li>檢舉內容</li>
+        <li>截圖或證據</li>
+        <li>客服往來</li>
+        <li>申訴內容</li>
+      </ul>
+
+      <h2>三、我們如何使用資料</h2>
+      <p>我們可能基於以下目的使用資料：</p>
+      <ol>
+        <li>建立與維護使用者帳號。</li>
+        <li>提供心願共鳴、心語筆記、Avatar、任務與徽章等功能。</li>
+        <li>提供 Inner Soul、七色／脈輪光譜及其他自我探索功能。</li>
+        <li>產生與使用者內容相關的反思或祝福文字。</li>
+        <li>提供共鳴內容推薦。</li>
+        <li>提供遇見與塔友推薦。</li>
+        <li>保存個人歷史及反思紀錄。</li>
+        <li>提供及維護聊天功能。</li>
+        <li>偵測垃圾內容、詐騙、霸凌、仇恨、色情、威脅、暴力及其他違規內容。</li>
+        <li>處理檢舉、封鎖、停權及社群安全事件。</li>
+        <li>提供客服。</li>
+        <li>分析服務使用狀況及改善產品。</li>
+        <li>修正錯誤、維護安全及防止濫用。</li>
+        <li>遵守法律義務。</li>
+      </ol>
+
+      <h2>四、AI 與自動化處理</h2>
+      <p>Tayo 的部分功能可能使用人工智慧協助：</p>
+      <ul>
+        <li>理解使用者輸入內容</li>
+        <li>整理反覆出現的主題</li>
+        <li>產生反思文字</li>
+        <li>產生牌卡解讀或祝福選項</li>
+        <li>建立內在光譜</li>
+        <li>提供內容與共鳴推薦</li>
+        <li>協助內容安全審查</li>
+      </ul>
+      <p>目前使用的第三方 AI 服務提供者：</p>
+      <p>【AI Provider：Gemini&amp;ChatGPT&amp;Grok AI】</p>
+      <p>如使用者資料會傳送至第三方 AI 服務提供者，我們將於適當位置清楚告知資料用途，並依適用規範取得必要同意。</p>
+      <p>Tayo 不會在未經適當告知或同意的情況下，將原本為某一目的蒐集的個人資料任意轉作不相容用途。</p>
+
+      <h2>五、內容推薦、光譜與遇見</h2>
+      <p>若使用者開啟個人化體驗，我們可能根據其主動提供的心願、反思、提問及互動紀錄，整理近期較常出現的關注主題與內在狀態。</p>
+      <p>上述分析可能影響：</p>
+      <ul>
+        <li>Inner Soul</li>
+        <li>七色／脈輪光譜</li>
+        <li>共鳴內容推薦</li>
+        <li>遇見其他使用者的推薦</li>
+      </ul>
+      <p>Tayo 的推薦或光譜內容屬於反思與個人化體驗，不代表心理診斷、人格鑑定、醫療結論或任何科學量測結果。</p>
+
+      <h2>六、公開、匿名與私人內容</h2>
+      <h3>公開內容</h3>
+      <p>使用者選擇公開分享至「心願共鳴」的內容，可能被其他 Tayo 使用者看到。</p>
+      <h3>匿名內容</h3>
+      <p>使用者可選擇以匿名方式顯示部分內容。</p>
+      <p>「匿名」僅代表其他使用者無法從該內容直接看到公開身份。</p>
+      <p>為維護平台安全、防止濫用及處理檢舉，本公司仍可能在系統內將匿名內容與帳號識別資訊建立關聯。</p>
+      <h3>私人內容</h3>
+      <p>標示為私人或僅供個人查看的心語筆記，不會因使用心願共鳴而自動公開。</p>
+
+      <h2>七、第三方服務</h2>
+      <p>為提供 Tayo，我們可能使用以下第三方服務：</p>
+      <ul>
+        <li>AI Provider：【Gemini&amp;ChatGPT&amp;Grok AI】</li>
+      </ul>
+      <p>我們會要求相關第三方依其合約及適用法律採取適當的資料保護措施。</p>
+      <p>如涉及跨境資料傳輸，我們將依適用法令及必要措施進行處理。</p>
+
+      <h2>八、資料保存期間</h2>
+      <p>我們僅在提供服務、維護安全、處理爭議、履行法律義務及其他合法目的所必要期間保存資料。</p>
+      <p>目前預計保存原則：</p>
       <table>
         <thead>
           <tr>
             <th>資料類型</th>
-            <th>內容</th>
-            <th>來源</th>
+            <th>保存期間</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>帳號資料</td>
-            <td>電子郵件、密碼（由認證服務加密保存）、使用者 ID</td>
-            <td>您註冊或登入時提供</td>
+            <td>帳號存續期間及刪除後 7 日</td>
           </tr>
           <tr>
-            <td>個人檔案</td>
-            <td>暱稱／顯示名稱、能量值、形象／穿搭設定、性別或外觀偏好（若您有設定）</td>
-            <td>您在個人頁建立或編輯</td>
-          </tr>
-          <tr>
-            <td>占卜與筆記</td>
-            <td>牌陣、抽牌結果、解讀內容、收藏與占卜紀錄</td>
-            <td>您使用占卜與筆記功能時產生</td>
-          </tr>
-          <tr>
-            <td>許願內容</td>
-            <td>您發布的許願文字、共鳴紀錄與審核狀態</td>
-            <td>您主動發布；部分內容可能公開顯示給其他使用者</td>
+            <td>心願及社群內容</td>
+            <td>依使用者刪除或帳號刪除狀態保存，備份最多保留 7 日</td>
           </tr>
           <tr>
             <td>聊天資料</td>
-            <td>訊息、對話紀錄，以及您選擇傳送的照片</td>
-            <td>您使用聊天功能時產生</td>
+            <td>7 日</td>
           </tr>
           <tr>
-            <td>照片</td>
-            <td>相機拍攝或相簿選取的圖片</td>
-            <td>僅在您授權並選擇傳送時蒐集</td>
+            <td>檢舉與安全紀錄</td>
+            <td>7 日</td>
           </tr>
           <tr>
-            <td>購買資料</td>
-            <td>商品代碼、購買狀態、商店交易憑證／收據、帳務入帳所需資訊</td>
-            <td>您進行 App 內購買時，由 Google Play / App Store 與我們的伺服器處理</td>
+            <td>系統 Log / Diagnostics</td>
+            <td>30 日</td>
           </tr>
           <tr>
-            <td>語音合成內容</td>
-            <td>您選擇朗讀的解讀文字</td>
-            <td>您開啟語音播放時傳送至語音服務</td>
-          </tr>
-          <tr>
-            <td>裝置與技術資料</td>
-            <td>裝置型號、作業系統、App 版本、IP 位址、連線紀錄、錯誤日誌、本地偏好設定（例如語音選擇）</td>
-            <td>使用 App 時自動產生，用於運作、安全與除錯</td>
-          </tr>
-          <tr>
-            <td>位置（選擇性）</td>
-            <td>粗略或精確位置</td>
-            <td>僅在您於聊天等功能主動分享位置時蒐集；我們不會在背景持續追蹤位置</td>
+            <td>法律要求保留資料</td>
+            <td>依法定期間保存</td>
           </tr>
         </tbody>
       </table>
-      <p>我們目前<strong>不會</strong>為廣告目的蒐集廣告識別碼，也<strong>沒有</strong>把您的資料賣給第三方。</p>
+      <p>帳號刪除後，我們會於合理期間內刪除或去識別化相關資料，但依法必須保存、安全防詐或處理爭議所必要者除外。</p>
 
-      <h2>2. 我們如何使用資料</h2>
+      <h2>九、帳號及資料刪除</h2>
+      <p>使用者可以透過 App：<strong>設定 → 刪除帳號</strong> 提出刪除申請。</p>
+      <p>刪除帳號後，可能包含以下結果：</p>
       <ul>
-        <li>建立與管理您的帳號，驗證登入身分。</li>
-        <li>提供占卜、筆記、許願、聊天、個人形象與商店等核心功能。</li>
-        <li>核銷 App 內購買、發放能量或商品，並防止詐欺或重複請款。</li>
-        <li>將解讀文字轉成語音（若您使用朗讀功能）。</li>
-        <li>進行內容審核、維運、錯誤修復與資訊安全。</li>
-        <li>依您的請求回覆客服、處理資料刪除或更正。</li>
-        <li>遵守適用法令、商店政策或有權機關之合法要求。</li>
+        <li>個人資料刪除</li>
+        <li>心願及筆記刪除或去識別化</li>
+        <li>塔友關係解除</li>
+        <li>聊天紀錄依政策刪除或去識別化</li>
+        <li>任務、徽章及進度清除</li>
+      </ul>
+      <p>刪除完成後部分資料將無法恢復。</p>
+
+      <h2>十、撤回同意與個人資料權利</h2>
+      <p>使用者可以依適用法令要求：</p>
+      <ul>
+        <li>查詢或閱覽個人資料</li>
+        <li>取得複製本</li>
+        <li>補充或更正</li>
+        <li>停止蒐集、處理或利用</li>
+        <li>刪除資料</li>
+      </ul>
+      <p>若特定處理以使用者同意為基礎，使用者可依 App 內提供的方式撤回同意。</p>
+      <p>撤回同意不影響撤回前已合法完成的處理。</p>
+
+      <h2>十一、內容安全與社群審查</h2>
+      <p>為維護社群安全，我們可能使用自動化系統及人工方式檢查公開內容。</p>
+      <p>可能被限制或移除的內容包括：</p>
+      <ul>
+        <li>色情或裸露</li>
+        <li>仇恨或歧視</li>
+        <li>騷擾或霸凌</li>
+        <li>威脅或暴力</li>
+        <li>自傷或危險行為</li>
+        <li>詐騙</li>
+        <li>垃圾訊息</li>
+        <li>敏感個資外洩</li>
+        <li>其他違反社群規範的內容</li>
       </ul>
 
-      <h2>3. 權限說明</h2>
+      <h2>十二、資料安全</h2>
+      <p>我們採取合理的技術及組織措施，以降低個人資料遭未授權存取、洩漏、竄改、遺失或破壞的風險。</p>
+
+      <h2>十三、未成年人</h2>
+      <p>Tayo 的最低使用年齡為【18 歲】。</p>
+      <p>若特定地區法律要求不同的年齡限制或監護人同意，我們將依當地法律調整服務。</p>
+
+      <h2>十四、政策更新</h2>
+      <p>如本政策有重大修改，我們可能透過 App、電子郵件或其他適當方式通知使用者。</p>
+
+      <h2 id="contact">十五、聯絡我們</h2>
+      <p>如對個人資料、隱私或本政策有任何問題，可聯繫：</p>
       <ul>
-        <li><strong>網路</strong>：登入、同步資料、聊天、購買驗證與語音功能所必需。</li>
-        <li><strong>相機</strong>：僅在您於聊天中選擇拍照並傳送時使用。</li>
-        <li><strong>相簿</strong>：僅在您選擇上傳既有照片時使用。</li>
-        <li><strong>位置</strong>：僅在您選擇於聊天分享位置時使用，可隨時拒絕授權。</li>
-      </ul>
-      <p>拒絕非必要權限不會影響登入與占卜等基本功能，但相關附加功能將無法使用。</p>
-
-      <h2>4. 資料分享與第三方服務</h2>
-      <p>為提供本 App 功能，我們會把必要資料提供給以下服務供應商。他們僅能依其職務與隱私政策處理資料：</p>
-      <ul>
-        <li><strong>Supabase</strong>：帳號認證、資料庫與後端資料保存。</li>
-        <li><strong>Microsoft Azure</strong>：應用程式後端（購買驗證等）及 Azure Speech 語音合成。</li>
-        <li><strong>Stream</strong>：即時聊天、訊息與聊天圖片傳送。</li>
-        <li><strong>Knowlez</strong>：部分語音合成服務（若您選用對應語音）。</li>
-        <li><strong>Google Play / Apple App Store</strong>：處理付款、收據與退款。付款卡號等金流資料由商店處理，我們不會取得完整信用卡號。</li>
-        <li><strong>Google Fonts</strong>：App 顯示字型時，可能向 Google 伺服器請求字型檔。</li>
-      </ul>
-      <p>許願牆等社群功能中，您主動發布的暱稱與內容可能對其他使用者可見。請勿在公開內容中留下真實姓名、電話、地址或其他敏感資料。</p>
-      <p>除上述情形、您的同意、或法律要求外，我們不會向無關第三方提供您的個人資料。</p>
-
-      <h2>5. 跨境傳輸</h2>
-      <p>本 App 的伺服器與第三方服務可能位於台灣以外地區（例如雲端服務所在國家／地區）。您的資料可能因此被傳輸、保存或處理於境外。我們會要求供應商採取合理的安全措施。</p>
-
-      <h2>6. 保存期間</h2>
-      <ul>
-        <li>帳號與個人檔案：在您的帳號存續期間保存。</li>
-        <li>占卜紀錄、筆記、許願、聊天與購買入帳紀錄：為提供服務與帳務所需而保存。</li>
-        <li>技術日誌：通常僅短期保存，用於安全與除錯。</li>
-        <li>帳號刪除後：我們會在合理期間內刪除或去識別化，但法令要求保留的交易／帳務紀錄除外。</li>
-      </ul>
-
-      <h2>7. 資料安全</h2>
-      <p>我們透過加密傳輸（HTTPS）、存取控制與第三方雲端安全機制保護資料。但沒有任何網路傳輸或電子保存方式能保證百分之百安全。請妥善保管您的密碼，不要與他人共用帳號。</p>
-
-      <h2>8. 您的權利與帳號刪除</h2>
-      <p>依《個人資料保護法》等適用法令，您可以請求查詢、閱覽、製給複製本、補充更正、停止蒐集／處理／利用，或刪除您的個人資料。</p>
-      <p>若要刪除帳戶及關聯資料，請前往：<a href="delete-account.html">刪除塔友帳戶與關聯資料</a>。該頁說明會刪除與可能保留的資料，並提供申請表單。您也可以用註冊信箱寄至 <a href="mailto:kccazure2@gmail.com">kccazure2@gmail.com</a>，主旨寫「刪除塔友帳號」。我們會在驗證身分後處理，通常於 30 日內完成。</p>
-      <p>刪除帳號後，您的個人檔案、占卜紀錄、許願與聊天內容原則上不再提供服務存取；部分已公開的許願內容可能改為匿名或移除。商店內購紀錄仍可能由 Google / Apple 依其政策保存。</p>
-
-      <h2>9. 兒童隱私</h2>
-      <p>本 App 並非以 13 歲以下兒童為對象，我們也不會故意蒐集 13 歲以下兒童的個人資料。若您是家長或監護人，發現兒童提供了個人資料，請與我們聯絡，我們會儘速刪除。</p>
-
-      <h2>10. 政策更新</h2>
-      <p>我們可能因功能、法令或第三方服務變更而更新本政策。更新後會在本頁公布新版本與生效日期。重大變更時，我們也會在 App 或商店頁面適當告知。</p>
-
-      <h2 id="contact">11. 聯絡我們</h2>
-      <ul>
-        <li>App 名稱：塔友（Tayo）</li>
-        <li>Android 套件名稱：com.leadion.tayo</li>
-        <li>營運者：Leadion</li>
-        <li>隱私權與資料請求信箱：<a href="mailto:kccazure2@gmail.com">kccazure2@gmail.com</a></li>
-      </ul>
-    </div>
-
-    <div class="card en" id="en">
-      <h1>Privacy Policy</h1>
-      <p class="muted">Effective date: 16 September 2026 &nbsp;|&nbsp; Last updated: 16 September 2026</p>
-      <p>This Privacy Policy describes how <strong>Leadion</strong> (“we”, “us”) collects, uses, stores, shares, and deletes personal information in the <strong>Tayo</strong> mobile app (Chinese name: 塔友). By using the app, you understand the practices described here.</p>
-
-      <h2>1. Information we collect</h2>
-      <ul>
-        <li><strong>Account data:</strong> email address, password (stored in hashed form by our authentication provider), and user ID.</li>
-        <li><strong>Profile data:</strong> display name, energy balance, avatar/outfit settings, and appearance preferences you choose.</li>
-        <li><strong>Readings and notes:</strong> spreads, drawn cards, interpretations, favorites, and divination history.</li>
-        <li><strong>Wishes:</strong> wish text you publish, resonance activity, and moderation status. Some wish content may be visible to other users.</li>
-        <li><strong>Chat:</strong> messages and images you send.</li>
-        <li><strong>Photos:</strong> camera or photo-library images, only when you choose to send them.</li>
-        <li><strong>Purchases:</strong> product IDs, purchase status, and store receipts/tokens needed to credit items. Payment card numbers are handled by Google Play / the App Store, not by us.</li>
-        <li><strong>Text-to-speech content:</strong> interpretation text you ask the app to read aloud.</li>
-        <li><strong>Device and technical data:</strong> device type, OS, app version, IP address, connection logs, crash/error logs, and local preferences.</li>
-        <li><strong>Location (optional):</strong> only if you choose to share location in chat. We do not track location in the background.</li>
-      </ul>
-      <p>We do <strong>not</strong> sell your personal information, and we currently do <strong>not</strong> collect advertising IDs for ads.</p>
-
-      <h2>2. How we use information</h2>
-      <ul>
-        <li>Create and operate your account.</li>
-        <li>Provide readings, notes, wishes, chat, avatar, and shop features.</li>
-        <li>Verify in-app purchases, grant items/energy, and prevent fraud.</li>
-        <li>Generate speech when you use read-aloud.</li>
-        <li>Moderate content, maintain security, and fix bugs.</li>
-        <li>Respond to support and data requests.</li>
-        <li>Comply with law and app-store rules.</li>
-      </ul>
-
-      <h2>3. Permissions</h2>
-      <ul>
-        <li><strong>Internet:</strong> required for login, sync, chat, purchase verification, and speech.</li>
-        <li><strong>Camera / Photos:</strong> used only when you send a chat image.</li>
-        <li><strong>Location:</strong> used only if you share location in chat.</li>
-      </ul>
-
-      <h2>4. Sharing and processors</h2>
-      <p>We share information with service providers only as needed to run the app:</p>
-      <ul>
-        <li>Supabase (authentication and database)</li>
-        <li>Microsoft Azure (backend, purchase verification, and Azure Speech)</li>
-        <li>Stream (chat messages and chat images)</li>
-        <li>Knowlez (optional text-to-speech voices)</li>
-        <li>Google Play / Apple App Store (payments)</li>
-        <li>Google Fonts (font files used by the app)</li>
-      </ul>
-      <p>Content you publish on public features such as the wish wall may be visible to other users. Do not post sensitive personal data there.</p>
-
-      <h2>5. International transfer</h2>
-      <p>Servers and processors may be located outside your country. Your information may be transferred and stored in those locations under reasonable contractual and technical safeguards.</p>
-
-      <h2>6. Retention</h2>
-      <p>We keep account and service data while your account is active. After deletion, we delete or de-identify personal data within a reasonable period, except records we must keep for legal or accounting reasons (for example store transactions).</p>
-
-      <h2>7. Security</h2>
-      <p>We use HTTPS, access controls, and cloud-provider security. No method of transmission or storage is 100% secure. Please keep your password confidential.</p>
-
-      <h2>8. Your rights and account deletion</h2>
-      <p>You may request access, correction, restriction, or deletion of your personal data. To delete your account and associated data, use this page: <a href="delete-account.html">Delete Tayo account and associated data</a>. You can also email <a href="mailto:kccazure2@gmail.com">kccazure2@gmail.com</a> from your registered address with the subject “Delete Tayo account”. After we verify your identity, we will usually complete the request within 30 days.</p>
-
-      <h2>9. Children</h2>
-      <p>The app is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has provided data, contact us and we will delete it.</p>
-
-      <h2>10. Changes</h2>
-      <p>We may update this policy when features, law, or processors change. The latest version will be posted on this page with a new effective date.</p>
-
-      <h2>11. Contact</h2>
-      <ul>
-        <li>App: Tayo (塔友)</li>
-        <li>Android package: com.leadion.tayo</li>
-        <li>Operator: Leadion</li>
-        <li>Privacy email: <a href="mailto:kccazure2@gmail.com">kccazure2@gmail.com</a></li>
+        <li>熱點行銷股份有限公司</li>
+        <li>Email：<a href="mailto:service@hotspotmkt.com">service@hotspotmkt.com</a></li>
+        <li>地址：台北市大安區和平東路一段6號11樓</li>
       </ul>
     </div>
   </main>
   <footer>
-    <p>© 2026 Leadion. Tayo / 塔友 Privacy Policy.</p>
+    <p>© 2026 熱點行銷股份有限公司. Tayo 隱私權政策.</p>
   </footer>
 </body>
+
 </html>
